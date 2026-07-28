@@ -1722,7 +1722,7 @@ a, button {
 /* ============================================================
    LOGISTICS — INFO CARDS (secondary 3-column grid)
    Mobile:  single column
-   Tablet:  2 columns (skip RSVP)
+   Tablet:  2 columns
    Desktop: 3 columns
 ============================================================ */
 .logistics-info {
@@ -2312,7 +2312,7 @@ a, button {
     gap: 1.5rem;
   }
 
-  /* --- LOGISTICS INFO — 3 columns (skipping RSVP makes 2 visible) --- */
+  /* --- LOGISTICS INFO — 3 columns --- */
   .logistics-info__inner {
     grid-template-columns: repeat(3, 1fr);
   }

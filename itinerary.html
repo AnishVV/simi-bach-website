@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
+<body class="itinerary-page">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-nav" data-nav>
     <a class="brand" href="index.html" aria-label="CDMX home"><span class="brand__word">CDMX</span><span aria-hidden="true">☼</span></a>
@@ -20,6 +20,8 @@
         <li><a class="nav-link" href="overview.html">Overview</a></li>
         <li><a class="nav-link" href="itinerary.html" aria-current="page">Itinerary</a></li>
         <li><a class="nav-link" href="guide.html">Guide</a></li>
+        <li><a class="nav-link" href="outfits.html">Outfits</a></li>
+        <li><a class="nav-link" href="packing.html">Packing</a></li>
         <li><a class="nav-link" href="logistics.html">Logistics</a></li>
       </ul>
     </nav>
@@ -27,14 +29,14 @@
 
   <main id="main">
     <section class="hero hero--short" aria-labelledby="itinerary-title">
-      <div class="hero__media hero__media--right"><img src="images/hero/courtyard-arch.jpg" alt="Terracotta courtyard archway in Mexico City" width="1536" height="864" /></div>
+      <div class="hero__media hero__media--right"><img src="images/itinerary/hero-cocktails.png" alt="Rooftop mezcal cocktails at golden hour in Mexico City" width="1536" height="1024" /></div>
       <div class="hero__shade" aria-hidden="true"></div>
       <div class="hero__inner">
         <div class="hero__copy" data-reveal>
           <p class="kicker"><span aria-hidden="true">☼</span> The plan</p>
-          <h1 class="display display--sm" id="itinerary-title">Day By Day</h1>
+          <h1 class="display display--sm" id="itinerary-title">Day by Day</h1>
           <div class="ornament" aria-hidden="true"></div>
-          <p class="lede">Five days of sunshine, mezcal, and memories in the heart of Mexico City. Here’s what we have in store for our girl.</p>
+          <p class="lede">Four days in Mexico City with a clear rhythm: confirmed reservations, protected reset time, weather-aware activities, and an easy Sunday departure.</p>
           <p class="script" lang="es">¡salud a ella!</p>
         </div>
       </div>
@@ -44,52 +46,113 @@
       <div class="container timeline">
         <article class="day-card" data-reveal>
           <div class="day-card__rail"><span>Day</span><span class="day-card__num">1</span></div>
-          <div class="day-card__image"><div class="arch"><img src="images/hero/courtyard-arch.jpg" alt="Arrival courtyard archway" width="1536" height="864" loading="lazy" /></div></div>
-          <div class="day-card__body"><p class="kicker">Arrival + welcome dinner</p><h2>Bienvenidas</h2><p>Arrive, settle in, and soak up the vibes. We’ll toast to the weekend with rooftop drinks and a delicious welcome dinner at a local favorite.</p></div>
-          <div class="day-card__facts"><div class="day-fact"><span>Where</span><span>Roma Norte rooftop</span></div><div class="day-fact"><span>Vibes</span><span>Warm welcome</span></div><div class="day-fact"><span>Includes</span><span>Dinner + cocktails</span></div></div>
+          <div class="day-card__image"><div class="arch"><img src="images/itinerary/day-01-arrival.png" alt="Boutique casa arrival with luggage, flowers, cocktails, and a rooftop terrace" width="1536" height="1024" loading="lazy" /></div></div>
+          <div class="day-card__body">
+            <p class="kicker">Thursday, July 30</p>
+            <h2>Soft Landing</h2>
+            <p>A low-pressure arrival day to settle in, reconnect, and ease into the weekend. The night centers on a confirmed Madre Roof reservation, with an early close for anyone with a pre-sunrise Friday start.</p>
+            <ol class="schedule-list">
+              <li><time>Afternoon</time><span>Arrivals, check-in, unpack, and stock the casa.</span><small class="schedule-status">Anchor</small></li>
+              <li><time>6:15 PM</time><span>Madre Roof table for 9 in Roma Norte.</span><small class="schedule-status">Confirmed</small></li>
+              <li><time>Night</time><span>Early-ish close so the Friday morning crew can sleep.</span><small class="schedule-status">Planned</small></li>
+            </ol>
+            <details class="day-detail">
+              <summary><span>Arrival details</span></summary>
+              <div class="day-detail__grid">
+                <div><b>Before leaving</b><span>Share flight timing, save the Roma Sur address, and keep passport/ID easy to reach.</span></div>
+                <div><b>At the casa</b><span>Drop bags, claim rooms, make a quick market run if needed, and charge phones before going out.</span></div>
+                <div><b>Timing note</b><span>Keep the first night easy, comfortable, and close to home base before Friday's early start.</span></div>
+              </div>
+            </details>
+          </div>
+          <div class="day-card__facts"><div class="day-fact"><span>Base</span><span>Roma Sur</span></div><div class="day-fact"><span>Dinner</span><span>Madre Roof</span></div><div class="day-fact"><span>Status</span><span>Booked</span></div></div>
         </article>
 
         <article class="day-card" data-reveal>
           <div class="day-card__rail"><span>Day</span><span class="day-card__num">2</span></div>
-          <div class="day-card__image"><div class="arch"><img src="images/hero/roma-street.jpg" alt="Tree-lined Roma Norte street" width="1536" height="864" loading="lazy" /></div></div>
-          <div class="day-card__body"><p class="kicker">Markets, museums, wandering</p><h2>Explore</h2><p>Dive into the culture with colorful markets, iconic museums, and charming streets made for getting beautifully lost.</p></div>
-          <div class="day-card__facts"><div class="day-fact"><span>Where</span><span>Centro + Condesa</span></div><div class="day-fact"><span>Vibes</span><span>Culture + curiosity</span></div><div class="day-fact"><span>Includes</span><span>Museums + markets</span></div></div>
+          <div class="day-card__image"><div class="arch"><img src="images/itinerary/day-02-balloon.png" alt="Sunrise hot air balloons over Teotihuacan with breakfast and travel details" width="1536" height="1024" loading="lazy" /></div></div>
+          <div class="day-card__body">
+            <p class="kicker">Friday, July 31</p>
+            <h2>Peak Day</h2>
+            <p>The day starts with the confirmed Teotihuacán balloon flight for five guests, then shifts into a protected reset before the main dinner night.</p>
+            <ol class="schedule-list">
+              <li><time>5:00 AM</time><span>Balloon Flight + Gruta breakfast + Teotihuacán tour from Mexico City for five adults.</span><small class="schedule-status">Confirmed</small></li>
+              <li><time>Afternoon</time><span>Recovery block: hydrate, nap, shower, and get ready.</span><small class="schedule-status">Protected</small></li>
+              <li><time>5:30 PM</time><span>Masala & Maíz reservation for 10, then cocktails and dancing plan.</span><small class="schedule-status">Confirmed</small></li>
+            </ol>
+            <details class="day-detail">
+              <summary><span>Peak day details</span></summary>
+              <div class="day-detail__grid">
+                <div><b>Balloon crew</b><span>Five adults booked for an 8-hour all-inclusive experience: balloon flight, Gruta breakfast, and Teotihuacán tour.</span></div>
+                <div><b>Recovery block</b><span>No formal plans: nap, electrolytes, showers, and a slow reset before dinner.</span></div>
+                <div><b>Dinner plan</b><span>Masala & Maíz at 5:30 PM for 10, followed by cocktails and dancing if the group has energy.</span></div>
+              </div>
+            </details>
+          </div>
+          <div class="day-card__facts"><div class="day-fact"><span>Morning</span><span>5:00 AM balloon</span></div><div class="day-fact"><span>Dinner</span><span>Masala & Maíz</span></div><div class="day-fact"><span>Status</span><span>Booked</span></div></div>
         </article>
 
         <article class="day-card" data-reveal>
           <div class="day-card__rail"><span>Day</span><span class="day-card__num">3</span></div>
-          <div class="day-card__image"><div class="arch"><img src="images/guide/tacos.jpg" alt="Tacos and margarita on clay tableware" width="1536" height="864" loading="lazy" /></div></div>
-          <div class="day-card__body"><p class="kicker">Tacos, mezcal tasting, rooftop night</p><h2>Eat + Drink</h2><p>Savor the best bites in the city, sip mezcal like a pro, and dance under the stars at one of CDMX’s best rooftop bars.</p></div>
-          <div class="day-card__facts"><div class="day-fact"><span>Where</span><span>Roma + Juárez</span></div><div class="day-fact"><span>Vibes</span><span>Bold flavors</span></div><div class="day-fact"><span>Includes</span><span>Tacos + drinks</span></div></div>
+          <div class="day-card__image"><div class="arch"><img src="images/itinerary/day-03-xochimilco.png" alt="Colorful Xochimilco boat with canal picnic details after the rain" width="1536" height="1024" loading="lazy" /></div></div>
+          <div class="day-card__body">
+            <p class="kicker">Saturday, August 1</p>
+            <h2>Float + Dinner</h2>
+            <p>Saturday starts slower, then moves into a playful afternoon plan and a celebration evening, with the boat plan guided by the 1:00 PM weather check.</p>
+            <ol class="schedule-list">
+              <li><time>Morning</time><span>Brunch and a softer reset after Friday night.</span><small class="schedule-status">Planned</small></li>
+              <li><time>1:00 PM</time><span>Weather check: choose Xochimilco boat or switch to the rain backup.</span><small class="schedule-status">Weather call</small></li>
+              <li><time>Evening</time><span>Cocktails and celebration dinner.</span><small class="schedule-status">Planned</small></li>
+            </ol>
+            <details class="day-detail">
+              <summary><span>Saturday details</span></summary>
+              <div class="day-detail__grid">
+                <div><b>Brunch</b><span>Keep it slow: coffee, food, hydration, and enough buffer before the weather call.</span></div>
+                <div><b>If boat happens</b><span>Bring the practical bag: poncho, wet bag, sunscreen, and anything that should stay dry.</span></div>
+                <div><b>Evening</b><span>Cocktails, celebration dinner timing, and a flexible plan based on how the group feels.</span></div>
+              </div>
+            </details>
+          </div>
+          <div class="day-card__facts"><div class="day-fact"><span>Morning</span><span>Brunch</span></div><div class="day-fact"><span>Day</span><span>Weather call</span></div><div class="day-fact"><span>Status</span><span>Planned</span></div></div>
         </article>
 
         <article class="day-card" data-reveal>
           <div class="day-card__rail"><span>Day</span><span class="day-card__num">4</span></div>
-          <div class="day-card__image"><div class="arch"><img src="images/hero/casa-pool.jpg" alt="Casa courtyard pool" width="1536" height="864" loading="lazy" /></div></div>
-          <div class="day-card__body"><p class="kicker">Spa morning, pool time, sunset cocktails</p><h2>Relax + Play</h2><p>Unwind with a slow morning, a little lounging, and golden hour cocktails with our favorite people.</p></div>
-          <div class="day-card__facts"><div class="day-fact"><span>Where</span><span>La Condesa retreat</span></div><div class="day-fact"><span>Vibes</span><span>Recharged</span></div><div class="day-fact"><span>Includes</span><span>Spa + pool</span></div></div>
-        </article>
-
-        <article class="day-card" data-reveal>
-          <div class="day-card__rail"><span>Day</span><span class="day-card__num">5</span></div>
-          <div class="day-card__image"><div class="arch"><img src="images/guide/cocktails.jpg" alt="Candlelit mezcal cocktails" width="1536" height="864" loading="lazy" /></div></div>
-          <div class="day-card__body"><p class="kicker">Brunch, shopping, goodbyes-ish</p><h2>Hasta Luego</h2><p>One last brunch together, a little shopping, and plenty of hugs. Until next time, CDMX.</p></div>
-          <div class="day-card__facts"><div class="day-fact"><span>Where</span><span>Polanco + Roma</span></div><div class="day-fact"><span>Vibes</span><span>Grateful hearts</span></div><div class="day-fact"><span>Includes</span><span>Brunch + shopping</span></div></div>
+          <div class="day-card__image"><div class="arch"><img src="images/itinerary/day-04-departure.png" alt="Quiet Sunday breakfast with packed luggage and travel essentials in a Mexico City casa" width="1536" height="1024" loading="lazy" /></div></div>
+          <div class="day-card__body">
+            <p class="kicker">Sunday, August 2</p>
+            <h2>Easy Departures</h2>
+            <p>Sunday is intentionally simple: breakfast, packing, and staggered airport departures. No formal commitments, just a clean close to the weekend.</p>
+            <ol class="schedule-list">
+              <li><time>Morning</time><span>Simple breakfast or one last coffee nearby.</span><small class="schedule-status">Flexible</small></li>
+              <li><time>Before 11:00 AM</time><span>Checkout, bags packed, and house sweep complete.</span><small class="schedule-status">Anchor</small></li>
+              <li><time>All day</time><span>Staggered airport departures with extra transit time if rain hits.</span><small class="schedule-status">By flight</small></li>
+            </ol>
+            <details class="day-detail">
+              <summary><span>Departure details</span></summary>
+              <div class="day-detail__grid">
+                <div><b>House sweep</b><span>Check chargers, bathrooms, closets, fridge, passports, and shared purchases.</span></div>
+                <div><b>Airport buffer</b><span>Leave extra time for rain, traffic, luggage, and group goodbye photos.</span></div>
+                <div><b>Travel bag</b><span>Keep chargers, sunglasses, IDs, and anything fragile in your personal item.</span></div>
+              </div>
+            </details>
+          </div>
+          <div class="day-card__facts"><div class="day-fact"><span>Morning</span><span>Breakfast</span></div><div class="day-fact"><span>Plan</span><span>Pack + depart</span></div><div class="day-fact"><span>Pace</span><span>No commitments</span></div></div>
         </article>
       </div>
     </section>
 
     <section class="section section--forest">
       <div class="container section-head">
-        <p class="kicker"><span aria-hidden="true">☼</span> Good company. Great plans.</p>
-        <h2 class="section-title">Unforgettable Memories</h2>
-        <p class="script">can’t wait for the best weekend</p>
-        <a class="btn" href="logistics.html">View trip details</a>
+        <p class="kicker"><span aria-hidden="true">☼</span> Core details</p>
+        <h2 class="section-title">Mexico City for Simi</h2>
+        <p class="script">July 30 – Aug 2, 2026 · Roma Sur</p>
+        <a class="btn" href="logistics.html">View logistics</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="site-footer__inner"><div class="footer-note"><b>CDMX bachelorette getaway</b><span>¡salud a ella!</span></div><span aria-hidden="true">☼</span><nav class="footer-nav" aria-label="Footer navigation"><a href="index.html">Home</a><a href="overview.html">Overview</a><a href="guide.html">Guide</a><a href="logistics.html">Logistics</a></nav></div></footer>
+  <footer class="site-footer"><div class="site-footer__inner"><div class="footer-note"><b>Mexico City</b><span>July 30 – Aug 2, 2026 · Roma Sur</span></div><span aria-hidden="true">☼</span><nav class="footer-nav" aria-label="Footer navigation"><a href="index.html">Home</a><a href="overview.html">Overview</a><a href="guide.html">Guide</a><a href="outfits.html">Outfits</a><a href="packing.html">Packing</a><a href="logistics.html">Logistics</a></nav></div></footer>
   <script src="js/main.js"></script>
 </body>
 </html>
